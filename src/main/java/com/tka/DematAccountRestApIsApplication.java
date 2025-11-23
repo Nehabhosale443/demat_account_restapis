@@ -10,6 +10,7 @@ public class DematAccountRestApIsApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(DematAccountRestApIsApplication.class, args);
+		System.out.println("SpringBoot");
 	}
 	@Bean
 	public ModelMapper mapper() {
